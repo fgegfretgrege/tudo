@@ -1,0 +1,5 @@
+Nome: Ana
+Idade: 25 anos
+Cidade: São Paulo
+Curso: Python
+Linguagem: Programação
